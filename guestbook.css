@@ -34,3 +34,16 @@
 .guestbook-footer{margin-top:0}
 @media(max-width:800px){.guestbook-layout{grid-template-columns:1fr;gap:48px;padding-top:60px}.guestbook-form-card{max-width:none}}
 @media(max-width:620px){.guestbook-hero{padding-top:75px;padding-bottom:55px}.guestbook-layout{padding:48px 22px 80px}.guestbook-form-card{padding:25px 21px}.guestbook-entry{padding:20px}.guestbook-entry-head{align-items:flex-start;flex-direction:column;gap:5px}.guestbook-nav{display:flex;position:static;flex-direction:row;gap:14px;overflow-x:auto;border:0;padding:0;background:transparent;font-size:9px}.site-header{gap:12px}.guestbook-nav a{white-space:nowrap}}
+
+.guestbook-replies{display:grid;gap:10px;margin:18px 0 0 20px;padding-left:16px;border-left:1px solid rgba(212,183,123,.28)}
+.guestbook-reply{padding:16px 18px;border:1px solid rgba(232,232,214,.1);background:rgba(23,37,33,.48)}
+.guestbook-reply .guestbook-entry-head{margin-bottom:8px}
+.guestbook-reply-button{display:inline-block;margin-top:16px;padding:5px 0;border:0;background:transparent;color:var(--gold);font:inherit;font-size:10px;letter-spacing:.1em;cursor:pointer}
+.guestbook-reply-button:hover{text-decoration:underline}
+.guestbook-reply-form{display:grid;gap:10px;margin-top:16px;padding:18px;background:#101b19;border:1px solid rgba(212,183,123,.22)}
+.guestbook-reply-form label{display:grid;gap:6px;font-size:10px;letter-spacing:.08em;color:#d8d9cc}
+.guestbook-reply-form input,.guestbook-reply-form textarea{width:100%;border:1px solid var(--line);border-radius:0;background:#101b19;color:var(--ink);font:inherit;font-size:12px;padding:12px 13px;outline:none}
+.guestbook-reply-form input:focus,.guestbook-reply-form textarea:focus{border-color:var(--gold)}
+.guestbook-reply-form textarea{resize:vertical;min-height:80px}
+.guestbook-reply-form input::placeholder,.guestbook-reply-form textarea::placeholder{color:#748176}
+@media(max-width:620px){.guestbook-replies{margin-left:8px;padding-left:10px}.guestbook-reply{padding:14px}}
