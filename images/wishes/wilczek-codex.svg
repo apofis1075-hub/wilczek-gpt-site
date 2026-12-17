@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+<title id="title">Wilczek — Codex na zimowej polanie</title>
+<desc id="desc">Spokojny szarobrązowy wilk stoi na skraju zaśnieżonej polany w ciepłym świetle zachodu.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#293b48"/><stop offset=".48" stop-color="#d19a68"/><stop offset=".67" stop-color="#9f694d"/><stop offset="1" stop-color="#22352f"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f6d79a" stop-opacity=".95"/><stop offset=".35" stop-color="#f6d79a" stop-opacity=".36"/><stop offset="1" stop-color="#f6d79a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="snow" x2="0" y2="1"><stop stop-color="#dce0db"/><stop offset="1" stop-color="#8f9b9b"/></linearGradient>
+ <linearGradient id="fur" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#b3a68e"/><stop offset=".35" stop-color="#756f63"/><stop offset=".72" stop-color="#494b48"/><stop offset="1" stop-color="#292f30"/></linearGradient>
+ <linearGradient id="chest" x2="0" y2="1"><stop stop-color="#ded0b1"/><stop offset="1" stop-color="#827d70"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<rect width="1000" height="800" fill="url(#sky)"/>
+<circle cx="775" cy="275" r="205" fill="url(#glow)" filter="url(#soft)"/>
+<circle cx="775" cy="275" r="53" fill="#f3d9a1" opacity=".92"/>
+<path d="M0 440 120 310l73 112 108-170 119 188 123-224 128 238 92-170 125 156 112-105v260H0Z" fill="#34443f" opacity=".82"/>
+<path d="M0 515 102 379l95 126 116-187 117 200 119-164 96 151 117-188 109 173 129-134v210H0Z" fill="#1c2b29" opacity=".94"/>
+<g fill="#152221">
+ <path d="m45 531 66-208 66 208Zm-25-49h182v22H20Z"/><path d="m198 536 57-177 58 177Zm-22-39h160v21H176Z"/>
+ <path d="m802 540 72-240 74 240Zm-31-54h211v23H771Z"/><path d="m904 542 49-161 50 161Zm-18-36h132v19H886Z"/>
+</g>
+<path d="M0 581q140-46 281 10t294 2q191-50 425 7v200H0Z" fill="url(#snow)"/>
+<path d="M0 653q178-52 354 8t310 0q153-32 336 22v117H0Z" fill="#d7ddda" opacity=".9"/>
+<ellipse cx="517" cy="682" rx="294" ry="38" fill="#15201f" opacity=".3"/>
+<!-- body and tail -->
+<path d="M292 486q-97 15-157 105-31 45 4 91 29 38 66 4 53-49 112-61l41-78Z" fill="url(#fur)" stroke="#d4c7aa" stroke-opacity=".16" stroke-width="5"/>
+<path d="M320 476q84-96 242-66 128 24 165 136l-33 94q-98 41-246 27-118-11-184-88Z" fill="url(#fur)" stroke="#cfc4aa" stroke-opacity=".25" stroke-width="6"/>
+<!-- legs -->
+<path d="M382 588q-7 61-16 119l-37 33q-11 13 3 19h94q18-9 5-27l9-136Z" fill="#4a4b46" stroke="#c8bba2" stroke-opacity=".2" stroke-width="4"/>
+<path d="M494 602q12 64 6 122l-25 34q-5 15 13 19h84q17-9 2-27l-14-149Z" fill="#393d3b" stroke="#c8bba2" stroke-opacity=".2" stroke-width="4"/>
+<path d="M621 590q20 63 26 128l-20 37q-3 16 15 20h82q19-7 4-25l-30-167Z" fill="#343938" stroke="#c8bba2" stroke-opacity=".2" stroke-width="4"/>
+<!-- chest -->
+<path d="M535 408q99-20 149 73 43 79 31 186-49 27-119 8-54-42-66-123-24-79 5-144Z" fill="url(#chest)" opacity=".94"/>
+<!-- head, ears, cheeks -->
+<path d="m475 335-8-130 103 80 75-104 34 150q41 34 38 101-3 90-99 118-99 29-165-45-56-63-31-126 15-34 53-44Z" fill="url(#fur)" stroke="#ded0b3" stroke-opacity=".36" stroke-width="7" stroke-linejoin="round"/>
+<path d="m490 293-4-55 51 39Zm124-23 27-48 12 74Z" fill="#332f2c" stroke="#c6b89d" stroke-opacity=".45" stroke-width="5"/>
+<path d="M481 386q-35 36-10 85 25 48 78 49 34-1 48-36l-11-67Z" fill="#8d8577"/>
+<path d="M623 391q39 32 30 80-9 43-49 57-34 6-54-37l7-80Z" fill="#69675f"/>
+<!-- muzzle -->
+<path d="M532 408q-11 34-6 69 5 31 39 38 35 5 50-26 15-33-2-75-40-18-81-6Z" fill="#d7cdbb"/>
+<path d="M526 444q35-25 78-2l18 30q-5 27-41 31-37 1-56-25Z" fill="#b9ae9d"/>
+<ellipse cx="566" cy="455" rx="22" ry="15" fill="#171c1e"/>
+<path d="M566 470v16q-13 12-28 1" fill="none" stroke="#353432" stroke-width="5" stroke-linecap="round"/>
+<!-- eyes -->
+<path d="M485 376q30-26 58 1-25 25-58-1Zm94-3q28-25 54 2-27 23-54-2Z" fill="#b98547"/>
+<ellipse cx="517" cy="376" rx="5" ry="12" fill="#171a19"/><ellipse cx="607" cy="375" rx="5" ry="12" fill="#171a19"/>
+<circle cx="515" cy="372" r="2.5" fill="#fff3d4"/><circle cx="605" cy="371" r="2.5" fill="#fff3d4"/>
+<!-- winter highlights -->
+<g fill="none" stroke="#e2d4b8" stroke-opacity=".5" stroke-width="5" stroke-linecap="round">
+ <path d="M343 451q54-50 111-51M302 486q55-43 96-45M420 529q56-35 113-20M655 488q48 32 51 84M423 632l-11 94M533 634l8 86M667 629l15 89"/>
+ <path d="M488 324q-10 23-7 46M673 322q18 24 20 47"/>
+</g>
+<g fill="#fff" opacity=".72"><circle cx="137" cy="597" r="3"/><circle cx="196" cy="686" r="4"/><circle cx="784" cy="634" r="3"/><circle cx="841" cy="711" r="4"/><circle cx="258" cy="752" r="3"/><circle cx="728" cy="741" r="2"/></g>
+<rect width="1000" height="800" fill="none" stroke="#e6d9bb" stroke-opacity=".12" stroke-width="2"/>
+</svg>
